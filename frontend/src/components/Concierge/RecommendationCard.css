@@ -1,0 +1,101 @@
+.recommendation-card {
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 8px;
+  border-left: 4px solid #667eea;
+  transition: all 0.2s;
+}
+
+.recommendation-card:hover {
+  background: #f0f4ff;
+  transform: translateX(4px);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  margin-bottom: 1rem;
+}
+
+.card-header h3 {
+  color: #2c3e50;
+  margin: 0;
+  flex: 1;
+  font-size: 1.1rem;
+}
+
+.score {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.description {
+  color: #555;
+  margin-bottom: 1rem;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+.card-details {
+  margin-bottom: 1rem;
+}
+
+.detail-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.detail-item {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.detail-item .label {
+  font-weight: 600;
+  color: #2c3e50;
+  margin-right: 0.25rem;
+}
+
+.card-footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid #e0e0e0;
+  font-size: 0.9rem;
+}
+
+.price-info,
+.duration-info,
+.availability-info {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.price-label,
+.duration-label,
+.availability-label {
+  color: #7f8c8d;
+  font-weight: 500;
+}
+
+.price-value {
+  color: #27ae60;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.duration-value,
+.availability-value {
+  color: #2c3e50;
+  font-weight: 500;
+}
+
